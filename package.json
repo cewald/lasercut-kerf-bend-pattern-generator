@@ -12,16 +12,16 @@
     "lint:fix": "eslint --fix"
   },
   "dependencies": {
-    "@nuxt/fonts": "^1.2.0",
+    "@nuxt/fonts": "^1.2.1",
     "@nuxt/image": "^2.2.1",
-    "@nuxt/ui": "^4.13.0",
-    "@nuxtjs/i18n": "^10.6.0",
-    "@vueuse/nuxt": "^15.0.0",
-    "nuxt": "^4.6.4",
-    "nuxt-svgo": "^5.3.2",
+    "@nuxt/ui": "^4.13.1",
+    "@nuxtjs/i18n": "^10.7.0",
+    "@vueuse/nuxt": "^15.1.0",
+    "nuxt": "^4.7.0",
+    "nuxt-svgo": "^5.3.5",
     "typescript": "^7.0.2",
     "vue": "^3.5.39",
-    "vue-router": "^5.0.6"
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@cewald/eslint-config": "^2.5.11",
